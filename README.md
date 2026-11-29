@@ -6,11 +6,11 @@ My personal solutions to the **LeetCode Top Interview 150** study plan, implemen
 
 ## 📊 Progress Tracker
 
-- **Solved:** 51 / 150
+- **Solved:** 53 / 150
 - **Language:** Python 3
 
 ---
-
+****
 ## 📚 Topics & Solutions
 
 ### 1. Array & Hashing
@@ -124,6 +124,16 @@ My personal solutions to the **LeetCode Top Interview 150** study plan, implemen
 | 004 | [Pacific Atlantic Water Flow](https://leetcode.com/problems/pacific-atlantic-water-flow) | 🟡 Medium  | [Python](<./Graphs/Pacific Atlantic Water Flow.py>) |
 | 005 | [Number of Provinces](https://leetcode.com/problems/number-of-provinces)                 | 🟡 Medium  | [Python](<./Graphs/Number of Provinces.py>)         |
 | 006 | [Rotting Oranges](https://leetcode.com/problems/rotting-oranges)                         | 🟡 Medium  | [Python](<./Graphs/Rotting Oranges.py>)             |
+| 007 | [Walls and Gates](https://leetcode.com/problems/walls-and-gates)                         | 🟡 Medium  | [Python](<./Graphs/Walls and Gates.py>)             |
+
+---
+
+### 10. DP (Dynamic Problems)
+
+| #   | Problem                                                                                  | Difficulty | Solution                                            |
+| --- | ---------------------------------------------------------------------------------------- | ---------- | --------------------------------------------------- |
+| 001 | [Climbing Stairs](https://leetcode.com/problems/climbing-stairs)                         | 🟢 Easy    | [Python](<./Graphs/Climbing Stairs.py>)             |
+
 ---
 
 ## 🛠️ How to Run
