@@ -6,7 +6,7 @@ My personal solutions to the **LeetCode Top Interview 150** study plan, implemen
 
 ## 📊 Progress Tracker
 
-- **Solved:** 54 / 150
+- **Solved:** 55 / 150
 - **Language:** Python 3
 
 ---
@@ -134,6 +134,7 @@ My personal solutions to the **LeetCode Top Interview 150** study plan, implemen
 | --- | ---------------------------------------------------------------------------------------- | ---------- | --------------------------------------------------- |
 | 001 | [Climbing Stairs](https://leetcode.com/problems/climbing-stairs)                         | 🟢 Easy    | [Python](<./Graphs/Climbing Stairs.py>)             |
 | 002 | [House Robber I](https://leetcode.com/problems/house-robber)                             | 🟡 Medium  | [Python](<./Graphs/House Robber I.py>)              |
+| 002 | [House Robber II](https://leetcode.com/problems/house-robber-ii)                         | 🟡 Medium  | [Python](<./Graphs/House Robber II.py>)              |
 
 ---
 
