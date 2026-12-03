@@ -6,7 +6,7 @@ My personal solutions to the **LeetCode Top Interview 150** study plan, implemen
 
 ## 📊 Progress Tracker
 
-- **Solved:** 56 / 150
+- **Solved:** 57 / 150
 - **Language:** Python 3
 
 ---
@@ -136,6 +136,7 @@ My personal solutions to the **LeetCode Top Interview 150** study plan, implemen
 | 002 | [House Robber I](https://leetcode.com/problems/house-robber)                                | 🟡 Medium  | [Python](<./Graphs/House Robber I.py>)              |
 | 003 | [House Robber II](https://leetcode.com/problems/house-robber-ii)                            | 🟡 Medium  | [Python](<./Graphs/House Robber II.py>)             |
 | 004 | [Longest Palindromic Substring](https://leetcode.com/problems/longest-palindromic-substring)| 🟡 Medium  | [Python](<./Graphs/Longest Palindromic Substring.py>)|
+| 005 | [Coin Change](https://leetcode.com/problems/coin-change)                                    | 🟡 Medium  | [Python](<./Graphs/Coin Change.py>)                 |
 
 ---
 
