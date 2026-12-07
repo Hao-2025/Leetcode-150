@@ -6,7 +6,7 @@ My personal solutions to the **LeetCode Top Interview 150** study plan, implemen
 
 ## 📊 Progress Tracker
 
-- **Solved:** 59 / 150
+- **Solved:** 60 / 150
 - **Language:** Python 3
 
 ---
@@ -139,6 +139,7 @@ My personal solutions to the **LeetCode Top Interview 150** study plan, implemen
 | 005 | [Coin Change](https://leetcode.com/problems/coin-change)                                    | 🟡 Medium  | [Python](<./Graphs/Coin Change.py>)                 |
 | 006 | [Longest Increasing Subsequence](https://leetcode.com/problems/longest-increasing-subsequence)| 🟡 Medium  | [Python](<./Graphs/LIS.py>)                       |
 | 007 | [World Break](https://leetcode.com/problems/word-break)                                     | 🟡 Medium  | [Python](<./Graphs/World Break.py>)                 |
+| 008 | [Partition Equal Subset Sum](https://leetcode.com/problems//partition-equal-subset-sum/)    | 🟡 Medium  | [Python](<./Graphs/Partition Equal Subset Sum.py>)  |
 
 ---
 
