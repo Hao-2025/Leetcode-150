@@ -6,7 +6,7 @@ My personal solutions to the **LeetCode Top Interview 150** study plan, implemen
 
 ## 📊 Progress Tracker
 
-- **Solved:** 60 / 150
+- **Solved:** 61 / 150
 - **Language:** Python 3
 
 ---
@@ -49,8 +49,8 @@ My personal solutions to the **LeetCode Top Interview 150** study plan, implemen
 | 002 | [Longest substring without repeating characters](https://leetcode.com/problems/longest-substring-without-repeating-characters) | 🟡 Medium  | [Python](./Sliding%20Window/Longest%20substring%20without%20repeating%20characters.py) |
 | 003 | [Longest repeating char replacement](https://leetcode.com/problems/longest-repeating-character-replacement)                    | 🟡 Medium  | [Python](./Sliding%20Window/Longest%20repeating%20char%20replacement.py)               |
 | 004 | [Permutation in string](https://leetcode.com/problems/permutation-in-string)                                                   | 🟡 Medium  | [Python](./Sliding%20Window/Permutation%20in%20string.py)                              |
-| 005 | [Minimum window substring ](https://leetcode.com/problems/minimum-window-substring)                                            | 🔴 Hard    | [Python](./Sliding%20Window/Minimum%20indow%20substring.py)                            |
-
+| 005 | [Minimum window substring](https://leetcode.com/problems/minimum-window-substring)                                             | 🔴 Hard    | [Python](./Sliding%20Window/Minimum%20indow%20substring.py)                            |
+| 005 | [Sliding Window Maximum](https://leetcode.com/problems/sliding-window-maximum)                                                 | 🔴 Hard    | [Python](<./Sliding Window/Sliding Window Maximum.py>)                                 |
 ---
 
 ### 4. Stack
