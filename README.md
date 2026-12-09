@@ -6,7 +6,7 @@ My personal solutions to the **LeetCode Top Interview 150** study plan, implemen
 
 ## 📊 Progress Tracker
 
-- **Solved:** 61 / 150
+- **Solved:** 62 / 150
 - **Language:** Python 3
 
 ---
