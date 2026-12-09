@@ -61,7 +61,8 @@ My personal solutions to the **LeetCode Top Interview 150** study plan, implemen
 | 001 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses)                           | 🟢 Easy    | [Python](<./Stack/Valid parentheses.py>)              |
 | 002 | [Min Stack](https://leetcode.com/problems/min-stack)                                           | 🟡 Medium  | [Python](<./Stack/Min stack.py>)                      |
 | 003 | [Daily Temperatures](https://leetcode.com/problems/daily-temperatures)                         | 🟡 Medium  | [Python](<./Stack/Daily temperatures.py>)             |
-| 004 | [Largest Rectangle in Histogram](https://leetcode.com/problems/largest-rectangle-in-histogram) | 🔴 Hard    | [Python](<./Stack/Largest Rectangle in Histogram.py>) |
+| 004 | [Car Fleet](https://leetcode.com/problems/car-fleet)                                           | 🟡 Medium  | [Python](<./Stack/Car Fleet.py>)                      |
+| 005 | [Largest Rectangle in Histogram](https://leetcode.com/problems/largest-rectangle-in-histogram) | 🔴 Hard    | [Python](<./Stack/Largest Rectangle in Histogram.py>) |
 
 ---
 
