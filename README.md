@@ -6,7 +6,7 @@ My personal solutions to the **LeetCode Top Interview 150** study plan, implemen
 
 ## 📊 Progress Tracker
 
-- **Solved:** 63 / 150
+- **Solved:** 64 / 150
 - **Language:** Python 3
 
 ---
@@ -62,8 +62,9 @@ My personal solutions to the **LeetCode Top Interview 150** study plan, implemen
 | 002 | [Min Stack](https://leetcode.com/problems/min-stack)                                           | 🟡 Medium  | [Python](<./Stack/Min stack.py>)                      |
 | 003 | [Daily Temperatures](https://leetcode.com/problems/daily-temperatures)                         | 🟡 Medium  | [Python](<./Stack/Daily temperatures.py>)             |
 | 004 | [Car Fleet](https://leetcode.com/problems/car-fleet)                                           | 🟡 Medium  | [Python](<./Stack/Car Fleet.py>)                      |
-| 005 | [Evaluate Reverse Polish Notation](https://leetcode.com/problems/evaluate-reverse-polish-notation)| 🟡 Medium  | [Python](<./Stack/Evaluate Reverse Polish Notation.py>)                   |
-| 006 | [Largest Rectangle in Histogram](https://leetcode.com/problems/largest-rectangle-in-histogram) | 🔴 Hard    | [Python](<./Stack/Largest Rectangle in Histogram.py>) |
+| 005 | [Evaluate Reverse Polish Notation](https://leetcode.com/problems/evaluate-reverse-polish-notation)| 🟡 Medium  | [Python](<./Stack/Evaluate Reverse Polish Notation.py>)|
+| 006 | [Simplify Path](https://leetcode.com/problems//simplify-path)                                  | 🟡 Medium  | [Python](<./Stack/Simplify Path.py>)                  |
+| 007 | [Largest Rectangle in Histogram](https://leetcode.com/problems/largest-rectangle-in-histogram) | 🔴 Hard    | [Python](<./Stack/Largest Rectangle in Histogram.py>) |
 
 ---
 
