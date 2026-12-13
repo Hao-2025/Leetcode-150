@@ -37,5 +37,5 @@ class Solution():
             elif target < matrix[row][m]:
                 r = m - 1
             else:
-                return False
+                return True
         return False 
