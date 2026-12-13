@@ -6,7 +6,7 @@ My personal solutions to the **LeetCode Top Interview 150** study plan, implemen
 
 ## 📊 Progress Tracker
 
-- **Solved:** 65 / 150
+- **Solved:** 67 / 150
 - **Language:** Python 3
 
 ---
@@ -72,10 +72,11 @@ My personal solutions to the **LeetCode Top Interview 150** study plan, implemen
 
 | #   | Problem                                                                                                    | Difficulty | Solution                                                                  |
 | --- | ---------------------------------------------------------------------------------------------------------- | ---------- | ------------------------------------------------------------------------- |
-| 001 | [Search in Rotated Array](https://leetcode.com/problems/search-in-rotated-sorted-array)                    | 🟡 Medium  | [Python](<./Binary Search/Search in Rotated Array.py>)                  |
-| 002 | [Find Minimum in Rotated Sorted Array](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array) | 🟡 Medium  | [Python](<./Binary Search/Find Minimum in Rotated Sorted Array.py>) |
+| 001 | [Search in Rotated Array](https://leetcode.com/problems/search-in-rotated-sorted-array)                    | 🟡 Medium  | [Python](<./Binary Search/Search in Rotated Array.py>)                    |
+| 002 | [Find Minimum in Rotated Sorted Array](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array) | 🟡 Medium  | [Python](<./Binary Search/Find Minimum in Rotated Sorted Array.py>)       |
 | 003 | [Time Based Key-Value](https://leetcode.com/problems/time-based-key-value-store)                           | 🟡 Medium  | [Python](<./Binary Search/Time Based Key-Value.py>)                       |
-| 004 | [Median of Two Sorted Arrays](https://leetcode.com/problems/median-of-two-sorted-arrays)                   | 🔴 Hard    | [Python](<./Binary Search/Median of Two Sorted Arrays.py>)            |
+| 004 | [TSearch a 2D Matrix](https://leetcode.com/problems/search-a-2d-matrix)                                    | 🟡 Medium  | [Python](<./Binary Search/Search a 2D Matrix.py>)                         |
+| 005 | [Median of Two Sorted Arrays](https://leetcode.com/problems/median-of-two-sorted-arrays)                   | 🔴 Hard    | [Python](<./Binary Search/Median of Two Sorted Arrays.py>)                |
 
 ---
 
@@ -87,6 +88,7 @@ My personal solutions to the **LeetCode Top Interview 150** study plan, implemen
 | 002 | [Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists) | 🟢 Easy    | [Python](<./Linked List/Merge Two Sorted Lists.py>) |
 | 003 | [Linked List Cycle](https://leetcode.com/problems/linked-list-cycle)           | 🟢 Easy    | [Python](<./Linked List/Linked List Cycle.py>)      |
 | 004 | [LRU Cache](https://leetcode.com/problems/lru-cache)                           | 🟡 Medium  | [Python](<./Linked List/LRU Cache.py>)              |
+| 005 | [Reorder List](https://leetcode.com/problems/reorder-list)                     | 🟡 Medium  | [Python](<./Linked List/Reorder List.py>)           |
 
 ---
 
