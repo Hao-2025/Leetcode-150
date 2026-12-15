@@ -26,4 +26,4 @@ class Solution:
             elif p < k: return quickSelect(p+1, r)
             else:
                 return nums[p]
-        return quickSelect(0, len(nums) - 1)    
+        return quickSelect(0, len(nums) - 1)
