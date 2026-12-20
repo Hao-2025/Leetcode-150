@@ -31,5 +31,5 @@ class Solution():
             dist, x, y = heapq.heappop(minHeap)
             res.append([x, y])
             k -= 1
-
+            
         return res
