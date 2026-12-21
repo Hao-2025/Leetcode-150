@@ -164,7 +164,7 @@ My personal solutions to the **LeetCode Top Interview 150** study plan, implemen
 
 | #   | Problem                                                              | Difficulty | Solution                                 |
 | --- | -------------------------------------------------------------------- | ---------- | ---------------------------------------- |
-| 001 | [Merge Intervals](https://leetcode.com/problems/merge-intervals/)    | 🟡 Medium  | [Python](<./Backtracking/Merge Intervals.py>) |
+| 001 | [Merge Intervals](https://leetcode.com/problems/merge-intervals/)    | 🟡 Medium  | [Python](<./Intervals/Merge Intervals.py>) |
 
 ---
 
