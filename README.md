@@ -6,7 +6,7 @@ My personal solutions to the **LeetCode Top Interview 150** study plan, implemen
 
 ## 📊 Progress Tracker
 
-- **Solved:** 74 / 150
+- **Solved:** 75 / 150
 - **Language:** Python 3
 
 ---
@@ -157,6 +157,14 @@ My personal solutions to the **LeetCode Top Interview 150** study plan, implemen
 | --- | -------------------------------------------------------------------- | ---------- | ---------------------------------------- |
 | 001 | [Combination Sum](https://leetcode.com/problems/combination-sum/)    | 🟡 Medium  | [Python](<./Backtracking/Combination Sum.py>) |
 | 002 | [Subsets](https://leetcode.com/problems/subsets/)                    | 🟡 Medium  | [Python](<./Backtracking/Subsets.py>)         |
+
+---
+
+### 12. Intervals
+
+| #   | Problem                                                              | Difficulty | Solution                                 |
+| --- | -------------------------------------------------------------------- | ---------- | ---------------------------------------- |
+| 001 | [Merge Intervals](https://leetcode.com/problems/merge-intervals/)    | 🟡 Medium  | [Python](<./Backtracking/Merge Intervals.py>) |
 
 ---
 
