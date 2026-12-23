@@ -6,7 +6,7 @@ My personal solutions to the **LeetCode Top Interview 150** study plan, implemen
 
 ## 📊 Progress Tracker
 
-- **Solved:** 75 / 150
+- **Solved:** 70 / 150
 - **Language:** Python 3
 
 ---
@@ -15,29 +15,29 @@ My personal solutions to the **LeetCode Top Interview 150** study plan, implemen
 
 ### 1. Array & Hashing
 
-| #   | Problem                                                                                    | Difficulty | Solution                                                                 |
-| --- | ------------------------------------------------------------------------------------------ | ---------- | ------------------------------------------------------------------------ |
-| 001 | [Two Sum](https://leetcode.com/problems/two-sum/)                                          | 🟢 Easy    | [Python](<./Array-Hashing problems/TwoSum.py>)                           |
-| 002 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/)                    | 🟢 Easy    | [Python](<./Array-Hashing problems/Contains Duplicate.py>)               |
-| 003 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/)                              | 🟢 Easy    | [Python](<./Array-Hashing problems/Valid Anagram.py>)                    |
-| 004 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/)                            | 🟡 Medium  | [Python](<./Array-Hashing problems/Group Anagrams.py>)                   |
-| 005 | [Top K Frequent](https://leetcode.com/problems/top-k-frequent-elements/)                   | 🟡 Medium  | [Python](<./Array-Hashing problems/Top K Frequent.py>)                 |
-| 006 | [Encode and decode strings](https://leetcode.com/problems/encode-and-decode-strings/)      | 🟡 Medium  | [Python](<./Array-Hashing problems/Encode and decode strings.py>)    |
+| #   | Problem                                                                                     | Difficulty | Solution                                                                 |
+| --- | ------------------------------------------------------------------------------------------- | ---------- | ------------------------------------------------------------------------ |
+| 001 | [Two Sum](https://leetcode.com/problems/two-sum/)                                           | 🟢 Easy    | [Python](<./Array-Hashing problems/TwoSum.py>)                           |
+| 002 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/)                     | 🟢 Easy    | [Python](<./Array-Hashing problems/Contains Duplicate.py>)               |
+| 003 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/)                               | 🟢 Easy    | [Python](<./Array-Hashing problems/Valid Anagram.py>)                    |
+| 004 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/)                             | 🟡 Medium  | [Python](<./Array-Hashing problems/Group Anagrams.py>)                   |
+| 005 | [Top K Frequent](https://leetcode.com/problems/top-k-frequent-elements/)                    | 🟡 Medium  | [Python](<./Array-Hashing problems/Top K Frequent.py>)                 |
+| 006 | [Encode and decode strings](https://leetcode.com/problems/encode-and-decode-strings/)       | 🟡 Medium  | [Python](<./Array-Hashing problems/Encode and decode strings.py>)    |
 | 007 | [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | 🟡 Medium  | [Python](<./Array-Hashing problems/Product of Array Except Self.py>) |
-| 008 | [Valid Sudoku](https://leetcode.com/problems/valid-sudoku/)                                | 🟡 Medium  | [Python](<./Array-Hashing problems/Valid Sudoku.py>)                     |
+| 008 | [Valid Sudoku](https://leetcode.com/problems/valid-sudoku/)                                 | 🟡 Medium  | [Python](<./Array-Hashing problems/Valid Sudoku.py>)                     |
 | 009 | [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) | 🟡 Medium  | [Python](<./Array-Hashing problems/Longest Consecutive Sequence.py>)   |
 
 ---
 
 ### 2. Two Pointer
 
-| #   | Problem                                                                              | Difficulty | Solution                                                 |
-| --- | ------------------------------------------------------------------------------------ | ---------- | -------------------------------------------------------- |
-| 001 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/)                  | 🟢 Easy    | [Python](<./Two Pointer/Valid Palindrome.py>)            |
-| 002 | [Two Sum II](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/)        | 🟡 Medium  | [Python](<./Two Pointer/Two Sum II.py>)                |
-| 003 | [3Sum](https://leetcode.com/problems/3sum/)                                          | 🟡 Medium  | [Python](<./Two Pointer/3Sum.py>)                        |
-| 004 | [Container With Most Water](https://leetcode.com/problems/container-with-most-water/)| 🟡 Medium  | [Python](<./Two Pointer/Container With Most Water.py>)   |
-| 005 | [Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/)            | 🔴 Hard    | [Python](<./Two Pointer/Trapping Rain Water.py>)         |
+| #   | Problem                                                                               | Difficulty | Solution                                               |
+| --- | ------------------------------------------------------------------------------------- | ---------- | ------------------------------------------------------ |
+| 001 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/)                   | 🟢 Easy    | [Python](<./Two Pointer/Valid Palindrome.py>)          |
+| 002 | [Two Sum II](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/)         | 🟡 Medium  | [Python](<./Two Pointer/Two Sum II.py>)              |
+| 003 | [3Sum](https://leetcode.com/problems/3sum/)                                           | 🟡 Medium  | [Python](<./Two Pointer/3Sum.py>)                      |
+| 004 | [Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | 🟡 Medium  | [Python](<./Two Pointer/Container With Most Water.py>) |
+| 005 | [Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/)             | 🔴 Hard    | [Python](<./Two Pointer/Trapping Rain Water.py>)       |
 
 ---
 
@@ -45,12 +45,12 @@ My personal solutions to the **LeetCode Top Interview 150** study plan, implemen
 
 | #   | Problem                                                                                                                         | Difficulty | Solution                                                                           |
 | --- | ------------------------------------------------------------------------------------------------------------------------------- | ---------- | ---------------------------------------------------------------------------------- |
-| 001 | [Best time to buy and sell stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/)                               | 🟢 Easy    | [Python](<./Sliding Window/Best time to buy and sell stock.py>)            |
+| 001 | [Best time to buy and sell stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/)                               | 🟢 Easy    | [Python](<./Sliding Window/Best time to buy and sell stock.py>)                    |
 | 002 | [Longest substring without repeating characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | 🟡 Medium  | [Python](<./Sliding Window/Longest substring without repeating characters.py>) |
-| 003 | [Longest repeating char replacement](https://leetcode.com/problems/longest-repeating-character-replacement/)                    | 🟡 Medium  | [Python](<./Sliding Window/Longest repeating char replacement.py>)           |
-| 004 | [Permutation in string](https://leetcode.com/problems/permutation-in-string/)                                                   | 🟡 Medium  | [Python](<./Sliding Window/Permutation in string.py>)                          |
-| 005 | [Minimum window substring](https://leetcode.com/problems/minimum-window-substring/)                                             | 🔴 Hard    | [Python](<./Sliding Window/Minimum window substring.py>)                       |
-| 006 | [Sliding Window Maximum](https://leetcode.com/problems/sliding-window-maximum/)                                                 | 🔴 Hard    | [Python](<./Sliding Window/Sliding Window Maximum.py>)                         |
+| 003 | [Longest repeating char replacement](https://leetcode.com/problems/longest-repeating-character-replacement/)                    | 🟡 Medium  | [Python](<./Sliding Window/Longest repeating char replacement.py>)                 |
+| 004 | [Permutation in string](https://leetcode.com/problems/permutation-in-string/)                                                   | 🟡 Medium  | [Python](<./Sliding Window/Permutation in string.py>)                                |
+| 005 | [Minimum window substring](https://leetcode.com/problems/minimum-window-substring/)                                             | 🔴 Hard    | [Python](<./Sliding Window/Minimum window substring.py>)                             |
+| 006 | [Sliding Window Maximum](https://leetcode.com/problems/sliding-window-maximum/)                                                 | 🔴 Hard    | [Python](<./Sliding Window/Sliding Window Maximum.py>)                               |
 
 ---
 
@@ -153,19 +153,27 @@ My personal solutions to the **LeetCode Top Interview 150** study plan, implemen
 
 ### 11. Backtracking
 
-| #   | Problem                                                              | Difficulty | Solution                                 |
-| --- | -------------------------------------------------------------------- | ---------- | ---------------------------------------- |
-| 001 | [Combination Sum](https://leetcode.com/problems/combination-sum/)    | 🟡 Medium  | [Python](<./Backtracking/Combination Sum.py>) |
-| 002 | [Subsets](https://leetcode.com/problems/subsets/)                    | 🟡 Medium  | [Python](<./Backtracking/Subsets.py>)         |
+| #   | Problem                                                           | Difficulty | Solution                                      |
+| --- | ----------------------------------------------------------------- | ---------- | --------------------------------------------- |
+| 001 | [Combination Sum](https://leetcode.com/problems/combination-sum/) | 🟡 Medium  | [Python](<./Backtracking/Combination Sum.py>) |
+| 002 | [Subsets](https://leetcode.com/problems/subsets/)                 | 🟡 Medium  | [Python](<./Backtracking/Subsets.py>)         |
 
 ---
 
 ### 12. Intervals
 
-| #   | Problem                                                              | Difficulty | Solution                                 |
-| --- | -------------------------------------------------------------------- | ---------- | ---------------------------------------- |
-| 001 | [Merge Intervals](https://leetcode.com/problems/merge-intervals/)    | 🟡 Medium  | [Python](<./Intervals/Merge Intervals.py>) |
-| 002 | [Insert Interval](https://leetcode.com/problems/insert-interval/)    | 🟡 Medium  | [Python](<./Intervals/Insert Interval.py>) |
+| #   | Problem                                                               | Difficulty | Solution                                   |
+| --- | --------------------------------------------------------------------- | ---------- | ------------------------------------------ |
+| 001 | [Merge Intervals](https://leetcode.com/problems/merge-intervals/)     | 🟡 Medium  | [Python](<./Intervals/Merge Intervals.py>) |
+| 002 | [Insert Interval](https://leetcode.com/problems/insert-interval/)     | 🟡 Medium  | [Python](<./Intervals/Insert Interval.py>) |
+
+---
+
+### 13. StandAlone
+
+| #   | Problem                                                                       | Difficulty | Solution                                       |
+| --- | ----------------------------------------------------------------------------- | ---------- | ---------------------------------------------- |
+| 058 | [Length of Last Word](https://leetcode.com/problems/length-of-last-word/)     | 🟢 Easy    | [Python](<./StandAlone/Length of Last Word.py>) |
 
 ---
 
@@ -173,4 +181,4 @@ My personal solutions to the **LeetCode Top Interview 150** study plan, implemen
 
 1. Clone the repository:
    ```bash
-   git clone [https://github.com/Hao-2025/Leetcode-150.git](https://github.com/Hao-2025/Leetcode-150.git)
+   git clone [https://github.com/Hao-2025/Leetcode-](https://github.com/Hao-2025/Leetcode-)
