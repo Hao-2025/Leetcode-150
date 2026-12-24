@@ -6,7 +6,7 @@ My personal solutions to the **LeetCode Top Interview 150** study plan, implemen
 
 ## 📊 Progress Tracker
 
-- **Solved:** 70 / 150
+- **Solved:**  / 150
 - **Language:** Python 3
 
 ---
@@ -173,7 +173,8 @@ My personal solutions to the **LeetCode Top Interview 150** study plan, implemen
 
 | #   | Problem                                                                       | Difficulty | Solution                                       |
 | --- | ----------------------------------------------------------------------------- | ---------- | ---------------------------------------------- |
-| 058 | [Length of Last Word](https://leetcode.com/problems/length-of-last-word/)     | 🟢 Easy    | [Python](<./StandAlone/Length of Last Word.py>) |
+| 001 | [Length of Last Word](https://leetcode.com/problems/length-of-last-word/)     | 🟢 Easy    | [Python](<./StandAlone/Length of Last Word.py>) |
+| 002 | [Plus One](https://leetcode.com/problems/plus-one/)                           | 🟢 Easy    | [Python](<./StandAlone/Plus One.py>)            |
 
 ---
 
