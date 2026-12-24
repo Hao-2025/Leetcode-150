@@ -22,7 +22,7 @@
 # Output: [1]
 
 
-class Solution():
+class Solution:
     def maxSlidingWindow(self, nums: List[int], k: int)-> List[int]:
         output = []
         q = collections.deque()

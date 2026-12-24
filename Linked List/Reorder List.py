@@ -12,7 +12,7 @@
 # Input: head = [1,2,3,4,5]
 # Output: [1,5,2,4,3]
 
-class Solution():
+class Solution:
     def reorderList(self, head: ListNode)-> None:
         slow, fast = head, head.next
         while fast and fast.next:

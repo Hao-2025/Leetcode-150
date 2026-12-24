@@ -38,7 +38,7 @@
 # kthLargest.add(9); // return 7
 # kthLargest.add(9); // return 8
 
-class KthLargest():
+class KthLargest:
 
     def __init__(self, k: int, nums: List[int])-> None:
         self.minHeap, self.k = nums, k

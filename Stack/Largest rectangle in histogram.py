@@ -10,7 +10,7 @@
 # Input: heights = [2,4]
 # Output: 4
 
-class Solution(object):
+class Solution:
     def largestRectangleArea(self, heights: list[int]) -> int:
         maxArea = 0
         stack = [] # pair (index, height)

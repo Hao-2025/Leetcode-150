@@ -13,7 +13,7 @@
 # Input: nums = [7,7,7,7,7,7,7]
 # Output: 1
 
-class Solution():
+class Solution:
     def lengthOfLIS(self, nums: List[int])-> int:
         LIS = [1] * len(nums)
 

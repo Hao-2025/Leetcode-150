@@ -16,7 +16,7 @@
 # Output: [[1,7]]
 # Explanation: Intervals [1,4] and [4,7] are considered overlapping.
 
-class Solution():
+class Solution:
     def merge(self, intervals: List[List[int]])-> List[List[int]]:
         intervals.sort(key = lambda i: i[0])
         output = [intervals[0]]

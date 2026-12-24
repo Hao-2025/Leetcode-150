@@ -32,7 +32,7 @@
 # = 17 + 5
 # = 22
  
-class Solution():
+class Solution:
     def evalRPN(self, tokens: List[str])-> int:
         stack = []
         for c in tokens:

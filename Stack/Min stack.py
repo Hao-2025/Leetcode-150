@@ -30,7 +30,7 @@
 # minStack.getMin(); // return -2
 
 
-class MinStack(object):
+class MinStack:
 
     def __init__(self):
         self.stack = []

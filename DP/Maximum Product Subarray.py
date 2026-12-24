@@ -15,7 +15,7 @@
 # Output: 0
 # Explanation: The result cannot be 2, because [-2,-1] is not a subarray.
 
-class Solution():
+class Solution:
     def maxProduct(self, nums: List[int])-> int:
         res = max(nums)
         curMin, curMax = 1, 1

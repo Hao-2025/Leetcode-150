@@ -17,7 +17,7 @@
 # Input: s = "catsandog", wordDict = ["cats","dog","sand","and","cat"]
 # Output: false
 
-class Solution():
+class Solution:
     def wordBreak(self, s: str, wordDict: List[str])-> bool:
         dp = [False] * (len(s) + 1)
         dp[len(s)] = True

@@ -12,7 +12,7 @@
 # Input: temperatures = [30,60,90]
 # Output: [1,1,0]
 
-class Solution(object):
+class Solution:
     def dailyTemperatures(self, temperatures: list[int]) -> list[int]:
         res = [0] * len(temperatures)
         stack = [] # pair: [temp, index]

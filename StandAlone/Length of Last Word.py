@@ -17,7 +17,7 @@
 # Output: 6
 # Explanation: The last word is "joyboy" with length 6.
 
-class Solution():
+class Solution:
     def lengthOfLastWord(self, s: str)-> int:
         length = 0
         i = len(s) - 1

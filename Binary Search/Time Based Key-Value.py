@@ -21,7 +21,7 @@
 # Output
 # [null, null, "bar", "bar", null, "bar2", "bar2"]
 
-class TimeMap(object):
+class TimeMap:
 
     def __init__(self):
         self.store = {} # key: [list of [value, timestamp]]

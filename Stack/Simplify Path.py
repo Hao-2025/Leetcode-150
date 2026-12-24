@@ -58,7 +58,7 @@
 
 # "..." is a valid name for a directory in this problem.
 
-class Solution():
+class Solution:
     def simplifyPath(self, path: str)-> str:
         stack = []
         cur = ""

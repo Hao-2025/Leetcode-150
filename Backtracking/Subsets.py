@@ -10,7 +10,7 @@
 # Input: nums = [0]
 # Output: [[],[0]]
 
-class Solution():
+class Solution:
     def subsets(self, nums: List[int])-> List[List[int]]:
         res = []
 

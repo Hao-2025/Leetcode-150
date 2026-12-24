@@ -21,7 +21,7 @@
 # Input: stones = [1]
 # Output: 1
 
-class Solution():
+class Solution:
     def lastStoneWeight(self, stones: List[int])-> int:
         stones = [-s for s in stones]
         heapq.heapify(stones)

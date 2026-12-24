@@ -18,7 +18,7 @@
 # Explanation: Because the new interval [4,8] overlaps with [3,5],[6,7],[8,10].
 
 
-class Solution():
+class Solution:
     def insert(self, intervals:List[List[int]], newInterval:List[int])-> List[List[int]]:
         res = []
         
