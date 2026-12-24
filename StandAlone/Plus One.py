@@ -40,7 +40,7 @@
 # ​​​​​​​The array represents the integer 9. Incrementing by one gives 9 + 1 = 10. This is the smallest case where the result is longer than the input.
 
 
-class Solution():
+class Solution:
     def plusOne(self, digits: List[int])-> List[int]:
         i = len(digits) - 1
 
