@@ -6,7 +6,7 @@ My personal solutions to the **LeetCode Top Interview 150** study plan, implemen
 
 ## 📊 Progress Tracker
 
-- **Solved:**  / 150
+- **Solved:**  73 / 150
 - **Language:** Python 3
 
 ---
@@ -177,8 +177,8 @@ My personal solutions to the **LeetCode Top Interview 150** study plan, implemen
 | --- | ----------------------------------------------------------------------------- | ---------- | ---------------------------------------------- |
 | 001 | [Length of Last Word](https://leetcode.com/problems/length-of-last-word/)     | 🟢 Easy    | [Python](<./StandAlone/Length of Last Word.py>) |
 | 002 | [Plus One](https://leetcode.com/problems/plus-one/)                           | 🟢 Easy    | [Python](<./StandAlone/Plus One.py>)            |
-| 003 | [Add Binary](https://leetcode.com/problems/add-binary/)                       | 🟡 Medium  | [Python](<./StandAlone/Add Binary.py>)          |
-
+| 003 | [Add Binary](https://leetcode.com/problems/add-binary/)                       | 🟢 Easy    | [Python](<./StandAlone/Add Binary.py>)          |
+| 004 | [Reverse Bits](https://leetcode.com/problems/reverse-bits/)                   | 🟢 Easy    | [Python](<./StandAlone/Reverse Bits.py>)        |
 ---
 
 ## 🛠️ How to Run
