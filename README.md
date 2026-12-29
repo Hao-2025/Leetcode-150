@@ -6,7 +6,7 @@ My personal solutions to the **LeetCode Top Interview 150** study plan, implemen
 
 ## 📊 Progress Tracker
 
-- **Solved:**  75 / 150
+- **Solved:**  7 / 150
 - **Language:** Python 3
 
 ---
@@ -175,12 +175,18 @@ My personal solutions to the **LeetCode Top Interview 150** study plan, implemen
 
 | #   | Problem                                                                               | Difficulty | Solution                                       |
 | --- | ------------------------------------------------------------------------------------- | ---------- | ---------------------------------------------- |
-| 001 | [Length of Last Word](https://leetcode.com/problems/length-of-last-word/)             | 🟢 Easy    | [Python](<./StandAlone/Length of Last Word.py>) |
-| 002 | [Plus One](https://leetcode.com/problems/plus-one/)                                   | 🟢 Easy    | [Python](<./StandAlone/Plus One.py>)            |
-| 003 | [Add Binary](https://leetcode.com/problems/add-binary/)                               | 🟢 Easy    | [Python](<./StandAlone/Add Binary.py>)          |
-| 004 | [Reverse Bits](https://leetcode.com/problems/reverse-bits/)                           | 🟢 Easy    | [Python](<./StandAlone/Reverse Bits.py>)        |
-| 005 | [Number of 1 Bits](https://leetcode.com/problems/number-of-1-bits/)                   | 🟢 Easy    | [Python](<./StandAlone/Number of 1 Bits.py>)    |
-| 006 | [Factorial Trailing Zeroes](https://leetcode.com/problems/factorial-trailing-zeroes/) | 🟡 Medium  | [Python](<./StandAlone/Factorial Trailing Zeroes.py>) |
+### 13. StandAlone
+
+| #   | Problem                                                                               | Difficulty | Solution                                              |
+| --- | ------------------------------------------------------------------------------------- | ---------- | ----------------------------------------------------- |
+| 001 | [Length of Last Word](https://leetcode.com/problems/length-of-last-word/)             | 🟢 Easy    | [Python](<./StandAlone/Length of Last Word.py>)       |
+| 002 | [Plus One](https://leetcode.com/problems/plus-one/)                                   | 🟢 Easy    | [Python](<./StandAlone/Plus One.py>)                  |
+| 003 | [Add Binary](https://leetcode.com/problems/add-binary/)                               | 🟢 Easy    | [Python](<./StandAlone/Add Binary.py>)                |
+| 004 | [Reverse Bits](https://leetcode.com/problems/reverse-bits/)                           | 🟢 Easy    | [Python](<./StandAlone/Reverse Bits.py>)              |
+| 005 | [Number of 1 Bits](https://leetcode.com/problems/number-of-1-bits/)                   | 🟢 Easy    | [Python](<./StandAlone/Number of 1 Bits.py>)          |
+| 006 | [Sqrt(x)](https://leetcode.com/problems/sqrtx/)                                       | 🟢 Easy    | [Python](<./StandAlone/Sqrt(x).py>)                   |
+| 007 | [Factorial Trailing Zeroes](https://leetcode.com/problems/factorial-trailing-zeroes/) | 🟡 Medium  | [Python](<./StandAlone/Factorial Trailing Zeroes.py>) |
+| 008 | [Pow(x, n)](https://leetcode.com/problems/powx-n/)                                    | 🟡 Medium  | [Python](<./StandAlone/Pow(x, n).py>)                 |
 
 ---
 
