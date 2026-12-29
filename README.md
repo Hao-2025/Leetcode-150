@@ -171,12 +171,6 @@ My personal solutions to the **LeetCode Top Interview 150** study plan, implemen
 
 ### 13. StandAlone
 
-### 13. StandAlone
-
-| #   | Problem                                                                               | Difficulty | Solution                                       |
-| --- | ------------------------------------------------------------------------------------- | ---------- | ---------------------------------------------- |
-### 13. StandAlone
-
 | #   | Problem                                                                               | Difficulty | Solution                                              |
 | --- | ------------------------------------------------------------------------------------- | ---------- | ----------------------------------------------------- |
 | 001 | [Length of Last Word](https://leetcode.com/problems/length-of-last-word/)             | 🟢 Easy    | [Python](<./StandAlone/Length of Last Word.py>)       |
