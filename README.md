@@ -6,7 +6,7 @@ My personal solutions to the **LeetCode Top Interview 150** study plan, implemen
 
 ## 📊 Progress Tracker
 
-- **Solved:**  7 / 150
+- **Solved:**  79 / 150
 - **Language:** Python 3
 
 ---
@@ -179,8 +179,10 @@ My personal solutions to the **LeetCode Top Interview 150** study plan, implemen
 | 004 | [Reverse Bits](https://leetcode.com/problems/reverse-bits/)                           | 🟢 Easy    | [Python](<./StandAlone/Reverse Bits.py>)              |
 | 005 | [Number of 1 Bits](https://leetcode.com/problems/number-of-1-bits/)                   | 🟢 Easy    | [Python](<./StandAlone/Number of 1 Bits.py>)          |
 | 006 | [Sqrt(x)](https://leetcode.com/problems/sqrtx/)                                       | 🟢 Easy    | [Python](<./StandAlone/Sqrt(x).py>)                   |
-| 007 | [Factorial Trailing Zeroes](https://leetcode.com/problems/factorial-trailing-zeroes/) | 🟡 Medium  | [Python](<./StandAlone/Factorial Trailing Zeroes.py>) |
-| 008 | [Pow(x, n)](https://leetcode.com/problems/powx-n/)                                    | 🟡 Medium  | [Python](<./StandAlone/Pow(x, n).py>)                 |
+| 007 | [Palindrome Number](https://leetcode.com/problems/palindrome-number/)                 | 🟢 Easy    | [Python](<./StandAlone/Palindrome Number.py>)         |
+| 008 | [Factorial Trailing Zeroes](https://leetcode.com/problems/factorial-trailing-zeroes/) | 🟡 Medium  | [Python](<./StandAlone/Factorial Trailing Zeroes.py>) |
+| 009 | [Pow(x, n)](https://leetcode.com/problems/powx-n/)                                    | 🟡 Medium  | [Python](<./StandAlone/Pow(x, n).py>)                 |
+| 010 | [Max Points on a Line](https://leetcode.com/problems/max-points-on-a-line/)           | 🔴 Hard    | [Python](<./StandAlone/Max Points on a Line.py>)      |
 
 ---
 
