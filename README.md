@@ -171,8 +171,6 @@ My personal solutions to the **LeetCode Top Interview 150** study plan, implemen
 
 ### 13. StandAlone
 
-### 13. StandAlone
-
 | #   | Problem                                                                               | Difficulty | Solution                                              |
 | --- | ------------------------------------------------------------------------------------- | ---------- | ----------------------------------------------------- |
 | 001 | [Length of Last Word](https://leetcode.com/problems/length-of-last-word/)             | 🟢 Easy    | [Python](<./StandAlone/Length of Last Word.py>)       |
@@ -183,14 +181,15 @@ My personal solutions to the **LeetCode Top Interview 150** study plan, implemen
 | 006 | [Sqrt(x)](https://leetcode.com/problems/sqrtx/)                                       | 🟢 Easy    | [Python](<./StandAlone/Sqrt(x).py>)                   |
 | 007 | [Palindrome Number](https://leetcode.com/problems/palindrome-number/)                 | 🟢 Easy    | [Python](<./StandAlone/Palindrome Number.py>)         |
 | 008 | [Single Number](https://leetcode.com/problems/single-number/)                         | 🟢 Easy    | [Python](<./StandAlone/Single Number.py>)             |
-| 009 | [Factorial Trailing Zeroes](https://leetcode.com/problems/factorial-trailing-zeroes/) | 🟡 Medium  | [Python](<./StandAlone/Factorial Trailing Zeroes.py>) |
-| 010 | [Pow(x, n)](https://leetcode.com/problems/powx-n/)                                    | 🟡 Medium  | [Python](<./StandAlone/Pow(x, n).py>)                 |
-| 011 | [Max Points on a Line](https://leetcode.com/problems/max-points-on-a-line/)           | 🔴 Hard    | [Python](<./StandAlone/Max Points on a Line.py>)      |
+| 009 | [Single Number II](https://leetcode.com/problems/single-number-ii/)                   | 🟡 Medium  | [Python](<./StandAlone/Single Number II.py>)          |
+| 010 | [Factorial Trailing Zeroes](https://leetcode.com/problems/factorial-trailing-zeroes/) | 🟡 Medium  | [Python](<./StandAlone/Factorial Trailing Zeroes.py>) |
+| 011 | [Pow(x, n)](https://leetcode.com/problems/powx-n/)                                    | 🟡 Medium  | [Python](<./StandAlone/Pow(x, n).py>)                 |
+| 012 | [Max Points on a Line](https://leetcode.com/problems/max-points-on-a-line/)           | 🔴 Hard    | [Python](<./StandAlone/Max Points on a Line.py>)      |
 
 ---
 
-## 🛠️ How to Run
+   ## 🛠️ How to Run
 
 1. Clone the repository:
    ```bash
-   git clone [https://github.com/Hao-2025/Leetcode-.git](https://github.com/Hao-2025/Leetcode-.git)
+   git clone https://github.com/Hao-2025/Leetcode-.git
