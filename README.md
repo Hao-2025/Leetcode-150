@@ -6,7 +6,7 @@ My personal solutions to the **LeetCode Top Interview 150** study plan, implemen
 
 ## 📊 Progress Tracker
 
-- **Solved:**  80 / 150
+- **Solved:**  81 / 150
 - **Language:** Python 3
 
 ---
@@ -181,10 +181,11 @@ My personal solutions to the **LeetCode Top Interview 150** study plan, implemen
 | 006 | [Sqrt(x)](https://leetcode.com/problems/sqrtx/)                                       | 🟢 Easy    | [Python](<./StandAlone/Sqrt(x).py>)                   |
 | 007 | [Palindrome Number](https://leetcode.com/problems/palindrome-number/)                 | 🟢 Easy    | [Python](<./StandAlone/Palindrome Number.py>)         |
 | 008 | [Single Number](https://leetcode.com/problems/single-number/)                         | 🟢 Easy    | [Python](<./StandAlone/Single Number.py>)             |
-| 009 | [Single Number II](https://leetcode.com/problems/single-number-ii/)                   | 🟡 Medium  | [Python](<./StandAlone/Single Number II.py>)          |
-| 010 | [Factorial Trailing Zeroes](https://leetcode.com/problems/factorial-trailing-zeroes/) | 🟡 Medium  | [Python](<./StandAlone/Factorial Trailing Zeroes.py>) |
-| 011 | [Pow(x, n)](https://leetcode.com/problems/powx-n/)                                    | 🟡 Medium  | [Python](<./StandAlone/Pow(x, n).py>)                 |
-| 012 | [Max Points on a Line](https://leetcode.com/problems/max-points-on-a-line/)           | 🔴 Hard    | [Python](<./StandAlone/Max Points on a Line.py>)      |
+| 009 | [Missing Number](https://leetcode.com/problems/missing-number/)                       | 🟢 Easy    | [Python](<./StandAlone/Missing Number.py>)            |
+| 010 | [Single Number II](https://leetcode.com/problems/single-number-ii/)                   | 🟡 Medium  | [Python](<./StandAlone/Single Number II.py>)          |
+| 011 | [Factorial Trailing Zeroes](https://leetcode.com/problems/factorial-trailing-zeroes/) | 🟡 Medium  | [Python](<./StandAlone/Factorial Trailing Zeroes.py>) |
+| 012 | [Pow(x, n)](https://leetcode.com/problems/powx-n/)                                    | 🟡 Medium  | [Python](<./StandAlone/Pow(x, n).py>)                 |
+| 013 | [Max Points on a Line](https://leetcode.com/problems/max-points-on-a-line/)           | 🔴 Hard    | [Python](<./StandAlone/Max Points on a Line.py>)      |
 
 ---
 
